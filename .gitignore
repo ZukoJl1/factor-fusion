@@ -1,0 +1,43 @@
+# 操作系统、IDE 和 Python 运行文件
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.coverage
+.pytest_cache/
+.ipynb_checkpoints/
+build/
+dist/
+
+# 本地配置和凭据
+.env
+.env.*
+*.pem
+*.key
+credentials*
+secrets/
+config.json
+*.local.json
+
+# 研究数据、原 notebook、信号、诊断及备份
+data/
+output/
+outputs/
+results/
+fusion_*/
+*.xlsx
+*.xls
+*.feather
+*.parquet
+*.csv
+*.ipynb
+*.pkl
+*.npy
+*.npz
+*.zip
+*.log

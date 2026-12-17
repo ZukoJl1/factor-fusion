@@ -1,0 +1,4 @@
+interface:
+  display_name: "因子融合"
+  short_description: "用七种方法对股票因子做单次、批量或多层融合，导出信号与模型诊断"
+  default_prompt: "使用 $factor-fusion 将指定股票因子做等权和 PCA 融合，输出信号、载荷与覆盖率。"

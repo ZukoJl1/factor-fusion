@@ -1,0 +1,30 @@
+{
+  "input_file": "factor_panel.feather",
+  "feature_cols": ["BP", "EP", "ROE", "MOM"],
+  "columns": {
+    "date_col": "date",
+    "code_col": "Stkcd",
+    "ret_col": "futret",
+    "label_end_col": "label_end",
+    "industry_col": "industry",
+    "total_cap_col": "total_cap",
+    "float_cap_col": "float_cap"
+  },
+  "frequency": "m",
+  "preprocess_mode": "auto",
+  "preprocess_params": {"outlier": "mad", "multiple": 5.0, "zscore": true, "min_coverage": 0.8},
+  "rf_preprocess_params": {"neutralize_exempt_cols": []},
+  "methods": {
+    "equal": {},
+    "icir": {"windows": [36], "min_periods": 24},
+    "max_icir": {"window": 36, "min_periods": 24},
+    "factor_return": {"window": 36, "min_periods": 24},
+    "max_ic": {"window": 36, "min_periods": 24},
+    "pca": {"return_weight": true},
+    "rf": {"window": 73, "min_periods": 72, "rebalance_every": 12, "random_state": 42}
+  },
+  "output": {
+    "directory": "output", "format": "feather", "combined": true,
+    "save_config": true, "save_diagnostics": true, "dropna": false
+  }
+}
